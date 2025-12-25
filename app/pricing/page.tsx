@@ -60,17 +60,19 @@ export default function PricingPage() {
     <div className="bg-background text-foreground min-h-screen flex flex-col">
       {/* Navigation */}
       <nav className="border-b border-border px-6 py-4 flex items-center justify-between sticky top-0 z-50 bg-background/80 backdrop-blur">
-        <Link
-          href="/"
-          className="text-2xl font-bold bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent"
-        >
-          PersonaForge
+        <Link href="/" className="flex items-center gap-2">
+          <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-primary to-accent flex items-center justify-center text-sm font-bold text-white">
+            P
+          </div>
+          <span className="text-xl font-bold">PersonaForge</span>
         </Link>
         <div className="flex items-center gap-4">
           <Link href="/">
             <Button variant="ghost">Home</Button>
           </Link>
-          <Button className="bg-primary text-primary-foreground hover:bg-primary/90">Get Started</Button>
+          <Link href="/auth/sign-up">
+            <Button className="bg-primary text-primary-foreground hover:bg-primary/90">Get Started</Button>
+          </Link>
         </div>
       </nav>
 

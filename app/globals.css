@@ -143,3 +143,22 @@
     box-shadow: 0 0 20px rgba(106, 212, 255, 0.5);
   }
 }
+
+/* Gradient animation for hero text */
+@keyframes gradient {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+.animate-gradient {
+  animation: gradient 3s ease infinite;
+}
+
+/* Delay utility for staggered animations */
+.delay-1000 {
+  animation-delay: 1000ms;
+}
